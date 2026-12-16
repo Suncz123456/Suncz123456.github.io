@@ -70,6 +70,9 @@ a:hover { text-decoration: underline; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip { display: inline-block; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--muted); font-size: 0.85rem; }
 a.chip:hover { border-color: var(--teal); color: var(--teal); text-decoration: none; }
+.big-url { margin: 4px 0 18px; font-size: 1.35rem; font-weight: 700; word-break: break-all; }
+.big-url a { color: var(--teal); }
+code { background: #eef3f8; border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; font-size: 0.9em; }
 
 .section { padding: 40px 0; border-top: 1px solid var(--line); }
 .section.alt { background: #eef3f8; }
